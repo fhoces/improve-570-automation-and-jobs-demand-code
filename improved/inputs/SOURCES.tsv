@@ -1,0 +1,20 @@
+file	source	public_address	status_2026-12-28	sha256
+lebergott_wage_earners.tsv	Lebergott (1966), Labor force and employment 1800-1960, in NBER Studies in Income and Wealth 30 (also Historical Statistics 1975)	https://www.nber.org/books-and-chapters/output-employment-and-productivity-united-states-after-1800	public, not fetched (table typing needed)	
+davis_stettler_table9.tsv	Davis and Stettler (1966), Table 9, same NBER volume	https://www.nber.org/books-and-chapters/output-employment-and-productivity-united-states-after-1800	public, not fetched	
+whaples_hours.tsv	Whaples (2001), Hours of work in US history, EH.Net Encyclopedia	https://eh.net/encyclopedia/hours-of-work-in-u-s-history/	public, not fetched	
+bls_ces_mfg_hours.tsv; bls_ces_motor_vehicles.tsv	BLS Current Employment Statistics	https://www.bls.gov/ces/	refuses scripts: for the browser	
+ipums_motor_vehicles.tsv	IPUMS USA 1% samples 1910, 1920, 1930 (Ruggles et al. 2015)	https://usa.ipums.org/	needs a sign-in: route stopped	
+cotton_fibre_consumption.tsv	Historical Statistics of the United States (1975) and Statistical Abstracts	https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html	public, not fetched; years and series numbers not given in the paper	
+nber_ces_sic.csv	NBER-CES Manufacturing Industry Database, SIC version (SIC 2211, 2221, 3312, 3711)	https://www.nber.org/research/data/nber-ces-manufacturing-industry-database	public, not fetched	
+cotton_net_imports.tsv	net dollar imports of cotton manufactures 1820-1950 (source not named)		source not named	
+sandberg_import_price.tsv	Sandberg (1971), price of British cotton imports		book	
+hsus_cc205_sheeting.tsv	Carter et al. (2006), Historical Statistics Millennial Edition, Cc205	https://hsus.cambridge.org/	subscription: route stopped	
+import_penetration.tsv	Feenstra (1958-1994) and Schott (from 1995) import penetration	https://www.nber.org/research/data ; https://sompks4.github.io/sub_data.html	public, not fetched; exact files not named	
+hsus_raw_steel.tsv	Carter et al. (2006), raw steel short tons	https://hsus.cambridge.org/	subscription as cited; to 1970 free in the 1975 edition, series P 265-269 (https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html), later years in the Statistical Abstract	
+temin_rail_imports.tsv	Temin (1964), Iron and Steel in Nineteenth-Century America, p. 282		book	
+census_mfg_labour_share.tsv	Census of Manufactures (years not listed) and Annual Survey of Manufactures	https://www.census.gov/library/publications.html	public scans, not fetched; years not named	
+nber_macrohistory_mv.tsv	NBER Macrohistory Database, passenger car and truck production 1913-1950	https://www.nber.org/research/data/nber-macrohistory-database	public, not fetched; series numbers not named	
+wikipedia_mv_1910.tsv	Wikipedia, U.S. Automobile Production Figures (accessed 30 Jan 2019 by the author)	https://en.wikipedia.org/wiki/U.S._Automobile_Production_Figures	public, not fetched	
+wards_motor_vehicles.tsv	Ward's Automotive Yearbook, production and sales from 1951		commercial purchase: route stopped	
+population_gdp.tsv	population and real GDP per capita		source not named in the paper	
+# No real input was fetched: route 3. Our tests run on made-up files written by test/make_fake.py (not data, never counted).

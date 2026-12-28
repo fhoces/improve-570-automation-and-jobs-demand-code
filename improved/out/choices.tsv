@@ -1,0 +1,18 @@
+code	switch	default	place_in_paper	alternative
+C1	SAMPLE_YEARS	textiles 1820-1950 by decade + 1958-1995; steel 1860-1950 by decade + 1958-1982; autos 1910-1940 by decade + 1951-2007	inferred from printed N 52, 35, 61 (Table 1, p. 48), cut-offs p. 30, 1951 in panel C	autos 1910-1950 by decade + 1952-2007; or autos 1910, 1920, 1929, 1939 and 1951-2007 (same N; 1929 is the first BLS year)
+C2	WEEKS_PER_YEAR	52	p. 16 and p. 41 give weekly hours only	50
+C3	SHARE_INTERP	linear in the year, flat beyond the ends	p. 42: shares from 'various Census of Manufactures'	nearest Census year
+C4	SHARE_WAGEBILL	prodw / vship from 1958	p. 15: wage bill over value of shipments	pay / vship
+C5	MANMADE_YARDS_PER_LB	3	p. 41: weight of manmade fibres included	another ratio
+C6	CES_REAL_OUTPUT	sum of vship/piship over SIC 2211 and 2221	p. 41: 'deflated output of SIC 2211 and 2221'	sum vship / weighted piship
+C7	overlap years	every year with both fibre pounds and NBER-CES output	p. 41-42: 'the ten years when I had measures of both'	named ten years
+C8	IMPORT_PENETRATION	net imports / domestic production; C = Q(1+m)	footnote 18, p. 31	imports / consumption; C = Q/(1-m)
+C9	CLOTH_PRICE_1860	Sandberg	p. 42: both ranges name 1860	sheeting
+C10	WARD_PRORATE	mean NBER/Ward's ratio over overlap years	p. 42: 'prorated to match the NBER series'	last overlap year
+C11	AUTO_CONSUMPTION_BEFORE_SALES	production	p. 42 names Ward's sales only	none
+C12	HOURS_BEFORE_FIRST	Whaples' first value carried back to 1820	p. 41	drop the year
+C13	X_AT_YEAR	observed ln(As) in the panel C year	p. 19-20	trend value
+C14	F_TEST	Wald on b1 + 2 b2 x = 1/(1+delta), delta held fixed, F(1, N-5)	Table 1 note: two-tailed F tests	delta method over both regressions, z test
+C15	ROBUST	HC1	Table 1 note: robust standard errors	HC0
+C16	DS_YEAR_FOR	1830 uses Davis-Stettler 1831	p. 41	none
+C17	Ward's sales	used as printed, not prorated	p. 42	prorated like production

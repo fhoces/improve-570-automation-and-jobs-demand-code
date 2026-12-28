@@ -1,0 +1,35 @@
+exact: textiles 1820 elasticity vs planted                     1.10487987                   1.10487987                   passed
+exact: textiles 1950 elasticity vs planted                     0.25171141                   0.25171141                   passed
+exact: steel 1870 elasticity vs planted                        1.92945651                   1.92945651                   passed
+exact: steel 1950 elasticity vs planted                        -0.07091218                  -0.07091218                  passed
+exact: autos 1910 elasticity vs planted                        3.20147523                   3.20147523                   passed
+exact: autos 1951 elasticity vs planted                        1.12690060                   1.12690060                   passed
+N of textiles vs printed N                                     52                           52                           passed
+N of steel vs printed N                                        35                           35                           passed
+N of autos vs printed N                                        61                           61                           passed
+noise .05: textiles 1820 vs generator's own OLS                1.62346776                   1.62346776                   passed
+noise .05: textiles 1820 vs planted (2 robust SE = 0.325)      1.6235                       1.1009                       FAILED
+noise .05: textiles 1950 vs generator's own OLS                0.29435827                   0.29435827                   passed
+noise .05: textiles 1950 vs planted (2 robust SE = 0.105)      0.2944                       0.2507                       passed
+noise .05: steel 1870 vs generator's own OLS                   2.02918847                   2.02918847                   passed
+noise .05: steel 1870 vs planted (2 robust SE = 0.611)         2.0292                       1.9384                       passed
+noise .05: steel 1950 vs generator's own OLS                   -0.01476807                  -0.01476807                  passed
+noise .05: steel 1950 vs planted (2 robust SE = 0.195)         -0.0148                      -0.0622                      passed
+noise .05: autos 1910 vs generator's own OLS                   3.08442096                   3.08442095                   passed
+noise .05: autos 1910 vs planted (2 robust SE = 0.313)         3.0844                       3.2250                       passed
+noise .05: autos 1951 vs generator's own OLS                   0.97541668                   0.97541668                   passed
+noise .05: autos 1951 vs planted (2 robust SE = 0.120)         0.9754                       1.0826                       passed
+units: steel 1870 after rescaling output                       1.92945651                   1.92945651                   passed
+units: steel 1950 after rescaling output                       -0.07091218                  -0.07091218                  passed
+missing input file stops the run                               exit 1                       STOP in message              passed
+planted error caught: P1 weekly hours not made annual          max change 1.924, N changed False must be caught               passed
+planted error caught: P2 cotton net imports subtracted         max change 0.057, N changed False must be caught               passed
+planted error caught: P3 labour share from pay, not prodw      max change 0.261, N changed False must be caught               passed
+planted error caught: P4 household yards of 1820 left out      max change 0.028, N changed False must be caught               passed
+planted error caught: P5 auto years 1910-1950 decadal and 1952-2007 stopped: 'year 1951 not in the sample' must be caught               passed
+planted error caught: P6 elasticity without (1+delta)          max change 0.230, N changed False must be caught               passed
+diagnostic: textiles  implied growth of A (from ln(As) rate / (1+delta)) 0.032 a year; printed whole-period 0.029
+diagnostic: steel     implied growth of A (from ln(As) rate / (1+delta)) 0.025 a year; printed whole-period 0.024
+diagnostic: autos     implied growth of A (from ln(As) rate / (1+delta)) 0.062 a year; printed whole-period 0.014
+
+FAILED: noise .05: textiles 1820 vs planted (2 robust SE = 0.325)

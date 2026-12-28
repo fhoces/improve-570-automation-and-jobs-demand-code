@@ -1,0 +1,7 @@
+Diagnostic: noise sd .05 on ln D, 100 seeds. Share of seeds where |estimate - planted| < 2 robust SE; mean and sd of the gap.
+textiles  1820  coverage 0.90  mean gap +0.016  sd gap 0.228
+textiles  1950  coverage 0.94  mean gap +0.006  sd gap 0.068
+steel     1870  coverage 0.85  mean gap -0.015  sd gap 0.241
+steel     1950  coverage 0.98  mean gap -0.012  sd gap 0.101
+autos     1910  coverage 0.89  mean gap +0.002  sd gap 0.163
+autos     1951  coverage 0.96  mean gap -0.002  sd gap 0.066
