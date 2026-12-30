@@ -5,14 +5,14 @@
 | Study | Automation and Jobs: When Technology Boosts Employment |
 | Authors | James Bessen, 2019 |
 | Version used | Draft for the 69th Economic Policy Panel Meeting, April 2019 (the journal article, Economic Policy 34(100), 589-626, doi 10.1093/epolic/eiaa001, refused the script) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5 (build), under the census project's improvement protocol; second check by a new agent, also Claude Opus 5.5 |
 | Cost | 5.77 dollars at API list prices: 2.66 for the searches, the code and its checks and 3.11 for the second check and this repository |
 
 ## 1. Summary
-The author published no code and no data, and several of the historical series behind the main table sit in sources that need a subscription, a purchase or a sign-in. This improvement adds code, written from the paper alone, that goes from the historical source files the Appendix names to Table 1, panels A to C: the elasticity of demand with respect to labour productivity at an early year and about 1950. The code was tested on made-up files built from a known demand model, and it was never run on the author's data, so the new score is 4.
+The author published no code and no data, and several of the historical series behind the main table sit in sources that need a subscription, a purchase or a sign-in. This improvement adds code, written from the paper alone, that goes from the historical source files the Appendix names to Table 1, panels A to C: the elasticity of demand with respect to labour productivity at an early year and about 1950. The code was tested on made-up files built from a known demand model, and it was never run on the author's data, so the new score is 3.
 
 ## 2. What the authors published
 The paper and its Appendix ("Historical data sources", printed pp. 40-42). No code or data. Places searched on 28 December 2026: GitHub (two searches, no result); DataCite by title (no candidate); Harvard Dataverse (no usable answer); Zenodo (no result for the exact title); openICPSR (search page error); the author's own site, researchoninnovation.org, whose data page lists patent and fee-shifting data only. Earlier searches by the census (18 November 2026): OSF, Zenodo, Dataverse, GitHub, no result. The journal page refuses the script; its supplementary material was not seen.
