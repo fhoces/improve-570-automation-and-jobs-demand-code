@@ -4,6 +4,8 @@ Economic Policy 34(100), 589-626 (2019); draft for the 69th Economic Policy Pane
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 31 December 2026.** The study as published: 3 of 6. With this improvement: 3 of 6. The level of the study as published went from 2 to 3: the author's own Stata program was found with the journal article (the data file that it reads is not public). The improvement no longer raises the level. It still adds code for the steps before that file, from the historical sources to the series. See the note of that date at the end of the report.
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the paper
 by the census project, from the long historical series of three industries (cotton textiles, primary steel, motor vehicles) to Table 1, panels A
 to C, the elasticity of demand with respect to labour productivity at an early year and about 1950. It was tested on made-up files only and never
@@ -11,8 +13,9 @@ run on the author's data. Everything is in `improved/`. It holds none of the aut
 
 ## Where to get the original materials
 
-- **The paper**: https://doi.org/10.1093/epolic/eiaa001 (journal). The author published no code and no data. Section 2 of the report lists the
-  places searched.
+- **The paper**: https://doi.org/10.1093/epolic/eiaa001 (journal). The author's Stata program is in the
+  supplement of the journal article (found on 31 December 2026, after this code was written); the data file that it reads is not public. Section 2 of
+  the report lists the places searched before.
 - **Public inputs**: the NBER-CES Manufacturing Industry Database (https://www.nber.org/research/data/nber-ces-manufacturing-industry-database);
   the NBER Macrohistory Database (https://www.nber.org/research/data/nber-macrohistory-database); Historical Statistics of the United States,
   Colonial Times to 1970 (https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html), which holds raw steel

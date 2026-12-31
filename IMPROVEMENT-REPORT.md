@@ -5,14 +5,14 @@
 | Study | Automation and Jobs: When Technology Boosts Employment |
 | Authors | James Bessen, 2019 |
 | Version used | Draft for the 69th Economic Policy Panel Meeting, April 2019 (the journal article, Economic Policy 34(100), 589-626, doi 10.1093/epolic/eiaa001, refused the script) |
-| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score before | 3 of 6 since 31 December 2026: the author's Stata program for the tables and figures is posted with the journal article, and the data file that it reads is not. Before that date: 2 of 6: method described in detail; no code or data published |
 | Census score after | 3 of 6: code written from the paper, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5 (build), under the census project's improvement protocol; second check by a new agent, also Claude Opus 5.5 |
 | Cost | 5.77 dollars at API list prices: 2.66 for the searches, the code and its checks and 3.11 for the second check and this repository |
 
 ## 1. Summary
-The author published no code and no data, and several of the historical series behind the main table sit in sources that need a subscription, a purchase or a sign-in. This improvement adds code, written from the paper alone, that goes from the historical source files the Appendix names to Table 1, panels A to C: the elasticity of demand with respect to labour productivity at an early year and about 1950. The code was tested on made-up files built from a known demand model, and it was never run on the author's data, so the new score is 3.
+No code or data of the author was found when this work was done (a program of the author was found later, see the note of 31 December 2026), and several of the historical series behind the main table sit in sources that need a subscription, a purchase or a sign-in. This improvement adds code, written from the paper alone, that goes from the historical source files the Appendix names to Table 1, panels A to C: the elasticity of demand with respect to labour productivity at an early year and about 1950. The code was tested on made-up files built from a known demand model, and it was never run on the author's data, so the score with it is 3.
 
 ## 2. What the authors published
 The paper and its Appendix ("Historical data sources", printed pp. 40-42). No code or data. Places searched on 28 December 2026: GitHub (two searches, no result); DataCite by title (no candidate); Harvard Dataverse (no usable answer); Zenodo (no result for the exact title); openICPSR (search page error); the author's own site, researchoninnovation.org, whose data page lists patent and fee-shifting data only. Earlier searches by the census (18 November 2026): OSF, Zenodo, Dataverse, GitHub, no result. The journal page refuses the script; its supplementary material was not seen.
@@ -56,3 +56,9 @@ Python 3.11 with numpy, pandas and scipy. From the folder `improved/`:
 
 ## 9. Files
 `improved/code/`: settings (every open choice), the series, the estimation, one command. `improved/test/`: the made-up file generator, the tests, the coverage diagnostic. `improved/inputs/SOURCES.tsv`: each input file, its source and its access. `improved/out/`: checks, choices, switch effects, coverage.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level of the study as published went from 2 to 3: the author's own Stata program was found with the journal article (the data file that it reads is not public). The improvement no longer raises the level. It still adds code for the steps before that file, from the historical sources to the series. The program is in the supplement of the journal article, https://academic.oup.com/economicpolicy/article-abstract/34/100/589/5709812. It was not known when this code was written, and it was not used or compared here. The level with this improvement stays at 3, now equal to the level as published: neither program has run on the author's data here. The author's program starts from a prepared data file. The code of this repository also builds the series from the historical sources that the paper names.
+
+31 December 2026: as published 2 to 3 of 6; with this improvement 3 of 6, unchanged.
